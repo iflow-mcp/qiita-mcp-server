@@ -1,5 +1,5 @@
 {
-  "name": "@2bo/qiita-mcp-server",
+  "name": "@iflow-mcp/qiita-mcp-server",
   "version": "0.1.0",
   "type": "module",
   "bin": {
